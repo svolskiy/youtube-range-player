@@ -1,15 +1,15 @@
-# Privacy Policy for YouTube Range Player
+# Privacy Policy for Range Player for the Very Popular Nameless Video Service
 Last updated: May 24, 2026
 
 # Overview
 
-YouTube Range Player ("the Extension", "we", "our") is a Safari web extension that lets you control YouTube playback by defining custom time ranges, managing playlists, and configuring loop and skip settings.
+Range Player for the Very Popular Nameless Video Service ("the Extension", "we", "our") is a Safari web extension that lets you control Very Popular Nameless Video Service playback by defining custom time ranges, managing playlists, and configuring loop and skip settings.
 
-We have designed YouTube Range Player to respect your privacy. The Extension does not collect, store, transmit, sell, or share any personal data. This Privacy Policy explains, in plain terms, how the Extension works with information.
+We have designed Range Player for the Very Popular Nameless Video Service to respect your privacy. The Extension does not collect, store, transmit, sell, or share any personal data. This Privacy Policy explains, in plain terms, how the Extension works with information.
 
 Information We Do Not Collect
 
-YouTube Range Player does not collect any personal or usage data. Specifically, the Extension does not:
+Range Player for the Very Popular Nameless Video Service does not collect any personal or usage data. Specifically, the Extension does not:
 - Collect personally identifiable information (name, email address, phone number, etc.)
 - Collect or assign advertising identifiers or device identifiers
 - Use analytics, tracking, or telemetry of any kind
@@ -21,11 +21,11 @@ YouTube Range Player does not collect any personal or usage data. Specifically, 
 
 # How the Extension Works
 
-YouTube Range Player operates entirely within your Safari browser, only on YouTube pages that you have chosen to open.
+Range Player for the Very Popular Nameless Video Service operates entirely within your Safari browser, only on YouTube pages that you have chosen to open.
 
 The Extension does not load, download, or fetch any web content on its own. It does not act as a browser, a proxy, or an intermediary between you and any website.
 
-The Extension reacts to videos loaded on a YouTube page you are already viewing and reads contextual information about the current video (such as video and playlist details available on that page) in order to apply your playback settings — time ranges, loops, and skips.
+The Extension reacts to videos loaded on a Very Popular Nameless Video Service page you are already viewing and reads contextual information about the current video (such as video and playlist details available on that page) in order to apply your playback settings — time ranges, loops, and skips.
 
 This contextual information is processed only in memory, on your device, in real time, solely to make the Extension's features work. It is never recorded, stored, or transmitted anywhere.
 
@@ -43,7 +43,7 @@ The data remains under your control. Removing the Extension from Safari deletes 
 
 # Third-Party Services: YouTube and Google
 
-YouTube Range Player is an independent extension and is not affiliated with, endorsed by, or sponsored by YouTube, Google LLC, or Apple Inc.
+Range Player for the Very Popular Nameless Video Service is an independent extension and is not affiliated with, endorsed by, or sponsored by YouTube, Google LLC, or Apple Inc.
 
 The Extension only operates on YouTube pages that you open yourself in Safari. Your use of YouTube is governed by YouTube's and Google's own terms and privacy policies. When you visit and use YouTube, Google may collect data about you independently of this Extension. That collection is outside our control and is not caused by the Extension.
 
@@ -54,11 +54,11 @@ YouTube Terms of Service — https://www.youtube.com/t/terms
 
 # Children's Privacy
 
-YouTube Range Player does not collect any data from anyone, including children. The Extension is not directed at children under the age of 13 (or the equivalent minimum age in your jurisdiction). Because no data is collected, no personal information from children is gathered, used, or disclosed.
+Range Player for the Very Popular Nameless Video Service does not collect any data from anyone, including children. The Extension is not directed at children under the age of 13 (or the equivalent minimum age in your jurisdiction). Because no data is collected, no personal information from children is gathered, used, or disclosed.
 
 # Data Security
 
-Because YouTube Range Player does not collect or transmit any data, there is no personal data held by the developer that could be exposed, lost, or misused. Your settings remain on your own device under the protection of your device's operating system and Safari.
+Because Range Player for the Very Popular Nameless Video Service does not collect or transmit any data, there is no personal data held by the developer that could be exposed, lost, or misused. Your settings remain on your own device under the protection of your device's operating system and Safari.
 
 # Changes to This Privacy Policy
 
